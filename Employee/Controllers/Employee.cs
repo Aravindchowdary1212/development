@@ -60,5 +60,24 @@ namespace Employee.Controllers
             _log.Info("class:" + classname + "employee1 end");
             return Ok(Employee);
         }
+
+        [HttpGet, Route("employee3")]
+        public IActionResult Employes3()
+        {
+            string Employee = string.Empty;
+            _log.Info("class:" + classname + "employee1 Start");
+
+            try
+            {
+                Employee = "Iam Check Branch Pullinh Requsted";
+            }
+            catch (Exception e)
+            {
+                _log.Error("class:" + classname + "employee " + e);
+                return BadRequest(e.Message);
+            }
+            _log.Info("class:" + classname + "employee1 end");
+            return Ok(Employee);
+        }
     }
 }
